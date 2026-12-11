@@ -12,7 +12,17 @@ DB_PATH = ROOT / "data" / "shop.db"
 REVIEWS_PATH = ROOT / "data" / "reviews.csv"
 INDEX_DIR = ROOT / "index"  # where the FAISS vector index is saved
 
-GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
+def _from_streamlit_secrets(name: str) -> str:
+    """On Streamlit Community Cloud, keys live in the app's Secrets, not in a .env file."""
+    try:
+        import streamlit as st
+
+        return str(st.secrets.get(name, ""))
+    except Exception:
+        return ""
+
+
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "") or _from_streamlit_secrets("GOOGLE_API_KEY")
 CHAT_MODEL = os.getenv("GEMINI_MODEL", "gemini-flash-latest")
 EMBED_MODEL = os.getenv("GEMINI_EMBED_MODEL", "models/gemini-embedding-001")
 
