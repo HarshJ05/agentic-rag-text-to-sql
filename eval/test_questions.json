@@ -1,0 +1,71 @@
+{
+  "sql": [
+    {
+      "question": "What was the total delivered revenue across all orders?",
+      "golden_sql": "SELECT ROUND(SUM(oi.line_revenue)) FROM orders o JOIN order_items oi ON o.order_id = oi.order_id WHERE o.status = 'Delivered'"
+    },
+    {
+      "question": "Which product had the highest delivered revenue?",
+      "golden_sql": "SELECT p.product_name FROM orders o JOIN order_items oi ON o.order_id = oi.order_id JOIN products p ON p.product_id = oi.product_id WHERE o.status = 'Delivered' GROUP BY p.product_name ORDER BY SUM(oi.line_revenue) DESC LIMIT 1"
+    },
+    {
+      "question": "How many orders were placed through Quick Commerce?",
+      "golden_sql": "SELECT COUNT(*) FROM orders WHERE channel = 'Quick Commerce'"
+    },
+    {
+      "question": "Which region had the highest delivered revenue?",
+      "golden_sql": "SELECT o.region FROM orders o JOIN order_items oi ON o.order_id = oi.order_id WHERE o.status = 'Delivered' GROUP BY o.region ORDER BY SUM(oi.line_revenue) DESC LIMIT 1"
+    },
+    {
+      "question": "In which month was sunscreen delivered revenue the highest?",
+      "golden_sql": "SELECT strftime('%Y-%m', o.order_date) FROM orders o JOIN order_items oi ON o.order_id = oi.order_id JOIN products p ON p.product_id = oi.product_id WHERE o.status = 'Delivered' AND p.category = 'Sunscreen' GROUP BY 1 ORDER BY SUM(oi.line_revenue) DESC LIMIT 1"
+    },
+    {
+      "question": "What percentage of orders were paid by COD?",
+      "golden_sql": "SELECT ROUND(100.0 * SUM(payment_mode = 'COD') / COUNT(*), 1) FROM orders"
+    },
+    {
+      "question": "How many inventory rows are below their reorder level?",
+      "golden_sql": "SELECT COUNT(*) FROM inventory WHERE stock_units < reorder_level"
+    },
+    {
+      "question": "How many units of Onion Hair Oil 150ml were sold in Delhi in July 2026?",
+      "golden_sql": "SELECT COALESCE(SUM(oi.quantity), 0) FROM orders o JOIN order_items oi ON o.order_id = oi.order_id JOIN products p ON p.product_id = oi.product_id WHERE p.product_name = 'Onion Hair Oil 150ml' AND o.city = 'Delhi' AND strftime('%Y-%m', o.order_date) = '2026-07'"
+    },
+    {
+      "question": "What is the return rate (%) for COD orders?",
+      "golden_sql": "SELECT ROUND(100.0 * SUM(status = 'Returned') / COUNT(*), 1) FROM orders WHERE payment_mode = 'COD'"
+    },
+    {
+      "question": "Which channel has the highest average order value for delivered orders?",
+      "golden_sql": "SELECT o.channel FROM orders o JOIN order_items oi ON o.order_id = oi.order_id WHERE o.status = 'Delivered' GROUP BY o.channel ORDER BY SUM(oi.line_revenue) / COUNT(DISTINCT o.order_id) DESC LIMIT 1"
+    }
+  ],
+  "reviews": [
+    {
+      "question": "What do customers in the South complain about in sunscreen reviews?",
+      "filters": {"category": "Sunscreen", "region": "South"},
+      "expected_keywords": ["sticky", "humid", "greasy"]
+    },
+    {
+      "question": "What packaging problems do customers mention?",
+      "filters": {},
+      "expected_keywords": ["leak", "pump", "broke", "seal"]
+    },
+    {
+      "question": "What side effects do people report with the niacinamide serum?",
+      "filters": {"category": "Serum"},
+      "expected_keywords": ["tingling", "redness"]
+    },
+    {
+      "question": "What do parents like about the baby products?",
+      "filters": {"category": "Baby Care"},
+      "expected_keywords": ["gentle", "rash", "tears", "mild"]
+    },
+    {
+      "question": "How do customers feel about delivery speed?",
+      "filters": {},
+      "expected_keywords": ["minutes", "late", "delay", "same evening"]
+    }
+  ]
+}

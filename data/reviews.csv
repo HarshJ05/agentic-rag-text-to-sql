@@ -1,0 +1,901 @@
+review_id,order_id,product_id,product_name,category,rating,review_text,review_date,channel,city,region
+R0001,3446,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-02-01,App,Pune,West
+R0002,2680,12,Baby Lotion 200ml,Baby Care,4,Mild smell and no tears during bath time.,2026-01-16,Offline Retail,Gurugram,North
+R0003,3345,11,Oil-Free Moisturiser 80ml,Moisturiser,2,"Too light for winter, my skin still feels dry.",2026-02-05,Marketplace,Pune,West
+R0004,6517,7,Onion Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-05-30,App,Bengaluru,South
+R0005,1336,9,10% Niacinamide Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2025-11-18,Offline Retail,Bengaluru,South
+R0006,2143,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2025-12-11,App,Mumbai,West
+R0007,6315,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-05-19,Quick Commerce,Jaipur,North
+R0008,7471,13,Baby Shampoo 200ml,Baby Care,2,Smell is stronger than other baby products.,2026-07-11,App,Ahmedabad,West
+R0009,3510,1,Vitamin C Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-02-03,Marketplace,Kochi,South
+R0010,4604,13,Baby Shampoo 200ml,Baby Care,3,Cap was loose and the product leaked during delivery.,2026-03-15,App,Delhi,North
+R0011,4576,15,Charcoal Face Wash for Men 100ml,Men's Grooming,3,No beard growth even after six weeks.,2026-03-10,Quick Commerce,Pune,West
+R0012,8802,1,Vitamin C Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-08-29,Website,Mumbai,West
+R0013,4856,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,1,"In Kochi weather this turns oily and sticky, not matte at all.",2026-03-27,Marketplace,Bengaluru,South
+R0014,9905,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-10-09,Marketplace,Mumbai,West
+R0015,9311,3,Ubtan Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-09-15,App,Bengaluru,South
+R0016,7843,9,10% Niacinamide Serum 30ml,Serum,1,"Packaging looked tampered, seal was broken.",2026-07-21,Marketplace,Mumbai,West
+R0017,6849,12,Baby Lotion 200ml,Baby Care,4,Mild smell and no tears during bath time.,2026-06-18,Offline Retail,Patna,East
+R0018,1586,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,3,"Feels sticky and heavy in Chennai humidity, I start sweating within an hour.",2025-11-25,Offline Retail,Kochi,South
+R0019,4457,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-03-10,App,Ahmedabad,West
+R0020,590,9,10% Niacinamide Serum 30ml,Serum,2,Pilling under sunscreen and makeup.,2025-10-31,App,Mumbai,West
+R0021,2653,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-01-15,App,Jaipur,North
+R0022,602,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2025-10-26,App,Gurugram,North
+R0023,9532,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-09-19,Website,Gurugram,North
+R0024,5702,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-05-06,Marketplace,Delhi,North
+R0025,7798,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-07-13,Website,Bengaluru,South
+R0026,9325,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-09-17,App,Gurugram,North
+R0027,9192,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Packaging looked tampered, seal was broken.",2026-09-11,Website,Delhi,North
+R0028,2689,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-01-12,Website,Mumbai,West
+R0029,9134,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-09-04,App,Lucknow,North
+R0030,4423,2,Tea Tree Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-03-05,Marketplace,Chennai,South
+R0031,5212,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-04-06,Offline Retail,Bengaluru,South
+R0032,5148,13,Baby Shampoo 200ml,Baby Care,3,"Lotion is a bit runny, spills easily.",2026-04-11,App,Kochi,South
+R0033,9389,2,Tea Tree Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-09-12,App,Chennai,South
+R0034,9736,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-09-18,App,Delhi,North
+R0035,4434,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-03-11,App,Delhi,North
+R0036,8626,14,Beard Growth Oil 30ml,Men's Grooming,2,No beard growth even after six weeks.,2026-08-10,Offline Retail,Kolkata,East
+R0037,6188,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-05-17,Website,Kolkata,East
+R0038,1448,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2025-11-27,App,Pune,West
+R0039,9744,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-09-24,Marketplace,Kolkata,East
+R0040,5585,3,Ubtan Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-04-25,Quick Commerce,Hyderabad,South
+R0041,7837,15,Charcoal Face Wash for Men 100ml,Men's Grooming,2,No beard growth even after six weeks.,2026-07-16,Offline Retail,Patna,East
+R0042,7507,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-07-08,Marketplace,Kolkata,East
+R0043,8387,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Finally a sunscreen that doesn't make me look greasy in office.,2026-08-03,Website,Bhubaneswar,East
+R0044,8046,14,Beard Growth Oil 30ml,Men's Grooming,1,Oil is greasy and the dropper leaks.,2026-07-26,Website,Delhi,North
+R0045,8316,7,Onion Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-07-30,Offline Retail,Kochi,South
+R0046,4756,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-03-18,Website,Mumbai,West
+R0047,5252,13,Baby Shampoo 200ml,Baby Care,2,"Lotion is a bit runny, spills easily.",2026-04-07,Quick Commerce,Jaipur,North
+R0048,2014,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-12-20,App,Delhi,North
+R0049,8838,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-08-29,App,Hyderabad,South
+R0050,2683,2,Tea Tree Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-01-04,App,Mumbai,West
+R0051,9500,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-09-24,Marketplace,Bengaluru,South
+R0052,9464,2,Tea Tree Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-09-14,App,Delhi,North
+R0053,5964,13,Baby Shampoo 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-05-18,Quick Commerce,Kochi,South
+R0054,9718,3,Ubtan Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-09-29,Marketplace,Delhi,North
+R0055,8380,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-08-12,App,Hyderabad,South
+R0056,782,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2025-11-06,Website,Jaipur,North
+R0057,4619,13,Baby Shampoo 200ml,Baby Care,4,"Very gentle on my baby's skin, no rashes.",2026-03-29,Quick Commerce,Gurugram,North
+R0058,8641,13,Baby Shampoo 200ml,Baby Care,2,Smell is stronger than other baby products.,2026-08-18,Website,Mumbai,West
+R0059,5255,2,Tea Tree Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-04-15,Website,Bengaluru,South
+R0060,8097,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-08-02,Marketplace,Mumbai,West
+R0061,2068,14,Beard Growth Oil 30ml,Men's Grooming,2,"Packaging looked tampered, seal was broken.",2025-12-16,Marketplace,Hyderabad,South
+R0062,2313,13,Baby Shampoo 200ml,Baby Care,5,Mild smell and no tears during bath time.,2025-12-31,App,Bengaluru,South
+R0063,5500,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-04-21,Marketplace,Ahmedabad,West
+R0064,9666,9,10% Niacinamide Serum 30ml,Serum,4,"Dark spots visibly lighter after six weeks. Delivered in 12 minutes, super convenient.",2026-09-29,Quick Commerce,Delhi,North
+R0065,3382,9,10% Niacinamide Serum 30ml,Serum,2,Caused tingling and redness on first use.,2026-02-01,Offline Retail,Kolkata,East
+R0066,4738,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2026-03-24,Quick Commerce,Mumbai,West
+R0067,5081,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-04-12,App,Delhi,North
+R0068,6121,1,Vitamin C Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-05-07,Website,Hyderabad,South
+R0069,2880,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-01-06,Website,Bengaluru,South
+R0070,1499,6,Onion Hair Oil 150ml,Hair Oil,2,"Too sticky, needs two washes to remove.",2025-11-15,Quick Commerce,Jaipur,North
+R0071,1648,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2025-12-03,Marketplace,Chennai,South
+R0072,6135,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2026-05-11,Website,Delhi,North
+R0073,3738,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-02-08,Marketplace,Pune,West
+R0074,5790,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-05-07,Marketplace,Kolkata,East
+R0075,8586,2,Tea Tree Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-08-15,Offline Retail,Jaipur,North
+R0076,9087,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,1,"Too expensive for such a small tube, finishes in three weeks.",2026-08-27,App,Ahmedabad,West
+R0077,72,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-10-21,Website,Jaipur,North
+R0078,4240,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-03-03,Marketplace,Chennai,South
+R0079,1357,7,Onion Shampoo 250ml,Shampoo,2,Cap was loose and the product leaked during delivery.,2025-11-16,Marketplace,Bengaluru,South
+R0080,755,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,"No white cast at all, blends in within seconds.",2025-10-29,Offline Retail,Ahmedabad,West
+R0081,7291,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-07-05,Website,Gurugram,North
+R0082,9425,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-09-08,App,Pune,West
+R0083,2614,2,Tea Tree Face Wash 100ml,Face Wash,3,"Makes my skin very dry after washing, had to use moisturiser immediately.",2025-12-29,Marketplace,Chennai,South
+R0084,2797,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion. Got it the same evening I ordered.",2026-01-20,Quick Commerce,Bengaluru,South
+R0085,221,13,Baby Shampoo 200ml,Baby Care,3,Smell is stronger than other baby products.,2025-10-11,Website,Delhi,North
+R0086,7960,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-07-21,Website,Kolkata,East
+R0087,6107,13,Baby Shampoo 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-05-15,Website,Patna,East
+R0088,9077,7,Onion Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-08-26,Quick Commerce,Delhi,North
+R0089,5259,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-04-09,Marketplace,Kolkata,East
+R0090,5069,13,Baby Shampoo 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-04-10,App,Pune,West
+R0091,4649,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-03-30,Website,Noida,North
+R0092,2285,6,Onion Hair Oil 150ml,Hair Oil,2,"Packaging looked tampered, seal was broken.",2025-12-15,Website,Bengaluru,South
+R0093,1117,11,Oil-Free Moisturiser 80ml,Moisturiser,3,"Too light for winter, my skin still feels dry.",2025-11-18,Website,Gurugram,North
+R0094,6544,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-05-27,Website,Chennai,South
+R0095,3487,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-01-31,Marketplace,Bengaluru,South
+R0096,5536,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-04-28,Marketplace,Gurugram,North
+R0097,5893,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,"Too greasy for the humid weather here, melts off by noon.",2026-05-04,Marketplace,Chennai,South
+R0098,3957,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-03-01,App,Mumbai,West
+R0099,4543,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2026-03-09,Marketplace,Noida,North
+R0100,2808,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2026-01-08,Marketplace,Delhi,North
+R0101,5444,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-04-25,App,Kochi,South
+R0102,10119,13,Baby Shampoo 200ml,Baby Care,4,"Very gentle on my baby's skin, no rashes.",2026-10-08,Website,Hyderabad,South
+R0103,7114,12,Baby Lotion 200ml,Baby Care,4,Mild smell and no tears during bath time.,2026-06-21,Offline Retail,Delhi,North
+R0104,3628,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-02-17,App,Mumbai,West
+R0105,254,9,10% Niacinamide Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2025-10-25,Marketplace,Chennai,South
+R0106,6075,1,Vitamin C Face Wash 100ml,Face Wash,3,Caused small breakouts on my chin.,2026-05-17,Marketplace,Bengaluru,South
+R0107,5766,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-05-10,App,Kolkata,East
+R0108,6843,13,Baby Shampoo 200ml,Baby Care,1,Smell is stronger than other baby products.,2026-06-06,Offline Retail,Mumbai,West
+R0109,1370,13,Baby Shampoo 200ml,Baby Care,3,Smell is stronger than other baby products.,2025-11-18,App,Kochi,South
+R0110,448,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,3,"Too expensive for such a small tube, finishes in three weeks.",2025-10-24,Marketplace,Chennai,South
+R0111,3434,9,10% Niacinamide Serum 30ml,Serum,2,Caused tingling and redness on first use.,2026-02-12,Quick Commerce,Hyderabad,South
+R0112,8378,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-08-10,Quick Commerce,Patna,East
+R0113,8129,2,Tea Tree Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-07-25,Marketplace,Bengaluru,South
+R0114,7300,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2026-07-01,Quick Commerce,Delhi,North
+R0115,3091,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Finally a sunscreen that doesn't make me look greasy in office.,2026-01-25,App,Gurugram,North
+R0116,5094,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-04-13,Marketplace,Delhi,North
+R0117,7356,12,Baby Lotion 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-07-05,Website,Kochi,South
+R0118,7101,12,Baby Lotion 200ml,Baby Care,5,Mild smell and no tears during bath time.,2026-06-16,Quick Commerce,Bengaluru,South
+R0119,1766,15,Charcoal Face Wash for Men 100ml,Men's Grooming,3,No beard growth even after six weeks.,2025-12-03,Quick Commerce,Pune,West
+R0120,6051,12,Baby Lotion 200ml,Baby Care,4,Mild smell and no tears during bath time.,2026-05-10,Website,Chennai,South
+R0121,819,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2025-11-11,Website,Delhi,North
+R0122,6459,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,1,"Feels sticky and heavy in Chennai humidity, I start sweating within an hour.",2026-06-05,Website,Bengaluru,South
+R0123,2719,8,Rice Water Shampoo 250ml,Shampoo,1,Made my scalp itchy and dry.,2026-01-11,Quick Commerce,Delhi,North
+R0124,4557,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-03-10,Website,Gurugram,North
+R0125,5232,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-04-06,App,Gurugram,North
+R0126,6203,2,Tea Tree Face Wash 100ml,Face Wash,1,The fragrance is too strong for sensitive skin.,2026-05-11,Marketplace,Delhi,North
+R0127,7731,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-07-13,App,Kochi,South
+R0128,2545,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2026-01-11,Website,Patna,East
+R0129,9022,10,Vitamin C Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2026-08-25,Marketplace,Lucknow,North
+R0130,4003,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-02-28,Website,Kolkata,East
+R0131,8472,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-08-13,Marketplace,Delhi,North
+R0132,4376,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2026-03-17,App,Kochi,South
+R0133,9252,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-09-02,Offline Retail,Bengaluru,South
+R0134,6738,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Finally a sunscreen that doesn't make me look greasy in office.,2026-06-01,Quick Commerce,Gurugram,North
+R0135,4455,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-03-14,App,Patna,East
+R0136,10201,7,Onion Shampoo 250ml,Shampoo,3,Hair fall actually increased after switching to this.,2026-10-07,Offline Retail,Gurugram,North
+R0137,5625,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-05-05,App,Pune,West
+R0138,1752,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"No white cast at all, blends in within seconds.",2025-12-11,Marketplace,Mumbai,West
+R0139,2445,13,Baby Shampoo 200ml,Baby Care,5,Mild smell and no tears during bath time.,2025-12-26,Offline Retail,Gurugram,North
+R0140,2670,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2025-12-30,Website,Mumbai,West
+R0141,6327,9,10% Niacinamide Serum 30ml,Serum,1,Pilling under sunscreen and makeup.,2026-05-21,Marketplace,Delhi,North
+R0142,5514,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-04-20,Marketplace,Mumbai,West
+R0143,4730,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-03-25,Website,Bengaluru,South
+R0144,8538,8,Rice Water Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-08-18,Marketplace,Kolkata,East
+R0145,974,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-11-12,Marketplace,Jaipur,North
+R0146,6924,12,Baby Lotion 200ml,Baby Care,4,Mild smell and no tears during bath time.,2026-06-14,Marketplace,Bengaluru,South
+R0147,4261,3,Ubtan Face Wash 100ml,Face Wash,3,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-03-16,Website,Chennai,South
+R0148,5430,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,3,Leaves a white cast on my skin tone.,2026-04-21,App,Delhi,North
+R0149,7171,7,Onion Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-06-26,Marketplace,Bengaluru,South
+R0150,3373,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-02-02,App,Pune,West
+R0151,10192,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-10-12,Marketplace,Hyderabad,South
+R0152,9202,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,1,Leaves a white cast on my skin tone.,2026-08-31,App,Kolkata,East
+R0153,1991,12,Baby Lotion 200ml,Baby Care,1,Cap was loose and the product leaked during delivery.,2025-12-07,Quick Commerce,Mumbai,West
+R0154,9568,3,Ubtan Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-09-16,Quick Commerce,Noida,North
+R0155,2282,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2025-12-25,Marketplace,Hyderabad,South
+R0156,137,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2025-10-12,Marketplace,Delhi,North
+R0157,488,13,Baby Shampoo 200ml,Baby Care,1,Smell is stronger than other baby products.,2025-11-02,Quick Commerce,Kolkata,East
+R0158,6545,3,Ubtan Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-06-04,Marketplace,Bengaluru,South
+R0159,9200,6,Onion Hair Oil 150ml,Hair Oil,2,Strong onion smell stays in the hair.,2026-09-10,Marketplace,Pune,West
+R0160,3133,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-01-29,Marketplace,Hyderabad,South
+R0161,1621,1,Vitamin C Face Wash 100ml,Face Wash,1,The fragrance is too strong for sensitive skin.,2025-12-04,App,Mumbai,West
+R0162,8509,2,Tea Tree Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-08-03,App,Pune,West
+R0163,3739,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-02-21,App,Ahmedabad,West
+R0164,1290,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2025-11-13,Marketplace,Delhi,North
+R0165,4903,6,Onion Hair Oil 150ml,Hair Oil,3,"Too sticky, needs two washes to remove.",2026-04-02,Marketplace,Kolkata,East
+R0166,3676,10,Vitamin C Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2026-02-09,Offline Retail,Gurugram,North
+R0167,7124,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-06-29,Quick Commerce,Pune,West
+R0168,5796,6,Onion Hair Oil 150ml,Hair Oil,2,"Packaging looked tampered, seal was broken.",2026-05-03,Marketplace,Delhi,North
+R0169,952,9,10% Niacinamide Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2025-11-07,App,Kochi,South
+R0170,4169,12,Baby Lotion 200ml,Baby Care,2,Smell is stronger than other baby products.,2026-03-02,Quick Commerce,Noida,North
+R0171,6425,11,Oil-Free Moisturiser 80ml,Moisturiser,2,Order was delayed twice without any update.,2026-05-28,Marketplace,Bengaluru,South
+R0172,160,13,Baby Shampoo 200ml,Baby Care,2,"Delivery took 9 days, very late.",2025-10-15,Marketplace,Pune,West
+R0173,5119,6,Onion Hair Oil 150ml,Hair Oil,2,Strong onion smell stays in the hair.,2026-03-30,Marketplace,Gurugram,North
+R0174,10057,8,Rice Water Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-10-10,Marketplace,Delhi,North
+R0175,6802,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,"No white cast at all, blends in within seconds.",2026-06-07,Marketplace,Delhi,North
+R0176,3142,2,Tea Tree Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-01-21,Marketplace,Hyderabad,South
+R0177,9958,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-10-04,Quick Commerce,Lucknow,North
+R0178,6139,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-05-19,Website,Gurugram,North
+R0179,2218,1,Vitamin C Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2025-12-16,Website,Gurugram,North
+R0180,8896,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-08-30,Marketplace,Pune,West
+R0181,7659,12,Baby Lotion 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-07-06,App,Bengaluru,South
+R0182,7393,1,Vitamin C Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far. Got it the same evening I ordered.",2026-07-07,Quick Commerce,Bhubaneswar,East
+R0183,6064,10,Vitamin C Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2026-05-18,Quick Commerce,Pune,West
+R0184,6218,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-05-24,Offline Retail,Delhi,North
+R0185,9229,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-09-08,Website,Delhi,North
+R0186,529,10,Vitamin C Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2025-10-21,Marketplace,Chennai,South
+R0187,8074,11,Oil-Free Moisturiser 80ml,Moisturiser,1,"Bottle arrived leaking, half the product spilled in the box.",2026-08-01,Offline Retail,Patna,East
+R0188,3811,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-02-22,Website,Lucknow,North
+R0189,8558,13,Baby Shampoo 200ml,Baby Care,3,Smell is stronger than other baby products.,2026-08-06,Quick Commerce,Jaipur,North
+R0190,6085,1,Vitamin C Face Wash 100ml,Face Wash,3,Caused small breakouts on my chin.,2026-05-06,Quick Commerce,Mumbai,West
+R0191,4547,1,Vitamin C Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-03-09,Quick Commerce,Delhi,North
+R0192,8053,3,Ubtan Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-07-22,Marketplace,Mumbai,West
+R0193,7531,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-07-06,Marketplace,Chennai,South
+R0194,431,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-10-27,Marketplace,Hyderabad,South
+R0195,3933,3,Ubtan Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-02-26,Website,Gurugram,North
+R0196,9455,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-09-21,Marketplace,Chennai,South
+R0197,3952,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-03-03,Website,Delhi,North
+R0198,554,15,Charcoal Face Wash for Men 100ml,Men's Grooming,1,Oil is greasy and the dropper leaks.,2025-10-26,App,Kolkata,East
+R0199,4572,7,Onion Shampoo 250ml,Shampoo,1,Hair fall actually increased after switching to this.,2026-03-11,Quick Commerce,Mumbai,West
+R0200,5952,1,Vitamin C Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-05-11,Offline Retail,Ahmedabad,West
+R0201,7016,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,"Too expensive for such a small tube, finishes in three weeks.",2026-06-19,Marketplace,Lucknow,North
+R0202,7706,1,Vitamin C Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-07-12,Website,Delhi,North
+R0203,6190,1,Vitamin C Face Wash 100ml,Face Wash,2,"Delivery took 9 days, very late.",2026-05-24,Marketplace,Pune,West
+R0204,3451,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2026-02-06,Quick Commerce,Pune,West
+R0205,4372,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-03-16,Website,Delhi,North
+R0206,1561,10,Vitamin C Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2025-11-24,App,Bengaluru,South
+R0207,1647,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"No white cast at all, blends in within seconds.",2025-11-23,Quick Commerce,Jaipur,North
+R0208,1422,12,Baby Lotion 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2025-11-20,Marketplace,Bengaluru,South
+R0209,2658,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2025-12-29,Website,Jaipur,North
+R0210,2911,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-01-11,Website,Noida,North
+R0211,9554,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-09-11,App,Delhi,North
+R0212,6592,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-05-26,Marketplace,Mumbai,West
+R0213,4090,13,Baby Shampoo 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-02-26,App,Pune,West
+R0214,2468,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-01-07,Website,Noida,North
+R0215,749,15,Charcoal Face Wash for Men 100ml,Men's Grooming,1,Oil is greasy and the dropper leaks.,2025-11-09,App,Chennai,South
+R0216,9920,3,Ubtan Face Wash 100ml,Face Wash,3,The fragrance is too strong for sensitive skin.,2026-10-02,Offline Retail,Hyderabad,South
+R0217,1816,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2025-12-06,Marketplace,Bengaluru,South
+R0218,2345,9,10% Niacinamide Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2025-12-30,Website,Mumbai,West
+R0219,1574,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-12-04,App,Gurugram,North
+R0220,4396,8,Rice Water Shampoo 250ml,Shampoo,2,"Too much fragrance, gives me a headache.",2026-03-05,App,Noida,North
+R0221,1591,8,Rice Water Shampoo 250ml,Shampoo,2,Made my scalp itchy and dry.,2025-11-30,Website,Mumbai,West
+R0222,6295,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-05-23,Website,Bengaluru,South
+R0223,3767,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-02-16,App,Lucknow,North
+R0224,6699,9,10% Niacinamide Serum 30ml,Serum,2,"No visible results even after a month, overhyped.",2026-05-27,Quick Commerce,Bengaluru,South
+R0225,5797,1,Vitamin C Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-05-06,Marketplace,Gurugram,North
+R0226,1821,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2025-12-04,App,Mumbai,West
+R0227,9735,6,Onion Hair Oil 150ml,Hair Oil,1,Didn't see any change in hair fall after two months.,2026-09-19,App,Bengaluru,South
+R0228,9478,3,Ubtan Face Wash 100ml,Face Wash,1,"Packaging looked tampered, seal was broken.",2026-09-09,Marketplace,Noida,North
+R0229,10104,2,Tea Tree Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-09-30,Website,Chennai,South
+R0230,67,2,Tea Tree Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2025-10-22,Marketplace,Chennai,South
+R0231,4982,7,Onion Shampoo 250ml,Shampoo,2,Hair fall actually increased after switching to this.,2026-04-03,Offline Retail,Noida,North
+R0232,6583,15,Charcoal Face Wash for Men 100ml,Men's Grooming,2,"Delivery took 9 days, very late.",2026-05-25,Marketplace,Pune,West
+R0233,1213,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2025-11-06,Website,Noida,North
+R0234,2434,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-01-02,Website,Delhi,North
+R0235,1660,2,Tea Tree Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2025-12-03,App,Kolkata,East
+R0236,167,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2025-10-10,App,Delhi,North
+R0237,2148,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2025-12-22,Website,Mumbai,West
+R0238,4777,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,3,"Too expensive for such a small tube, finishes in three weeks.",2026-04-01,Website,Bhubaneswar,East
+R0239,1565,9,10% Niacinamide Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2025-11-30,Quick Commerce,Gurugram,North
+R0240,7611,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-07-09,App,Noida,North
+R0241,8122,6,Onion Hair Oil 150ml,Hair Oil,3,Didn't see any change in hair fall after two months.,2026-07-29,Marketplace,Bengaluru,South
+R0242,466,8,Rice Water Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2025-10-25,Marketplace,Hyderabad,South
+R0243,8877,10,Vitamin C Serum 30ml,Serum,2,Caused tingling and redness on first use.,2026-08-23,App,Pune,West
+R0244,5610,10,Vitamin C Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2026-04-25,App,Bengaluru,South
+R0245,6550,3,Ubtan Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-05-28,Quick Commerce,Gurugram,North
+R0246,6156,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2026-05-22,Quick Commerce,Mumbai,West
+R0247,249,12,Baby Lotion 200ml,Baby Care,5,Mild smell and no tears during bath time.,2025-10-28,Marketplace,Pune,West
+R0248,8292,9,10% Niacinamide Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-08-05,Quick Commerce,Hyderabad,South
+R0249,454,1,Vitamin C Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2025-11-04,Marketplace,Hyderabad,South
+R0250,6640,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-05-26,Website,Bengaluru,South
+R0251,8630,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-08-22,Website,Mumbai,West
+R0252,3857,12,Baby Lotion 200ml,Baby Care,2,Smell is stronger than other baby products.,2026-02-12,Quick Commerce,Mumbai,West
+R0253,8727,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-08-18,Marketplace,Delhi,North
+R0254,1191,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2025-11-12,Marketplace,Noida,North
+R0255,2799,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-01-17,Website,Mumbai,West
+R0256,4408,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-03-15,Marketplace,Gurugram,North
+R0257,1347,7,Onion Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2025-11-11,App,Delhi,North
+R0258,841,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2025-10-29,Marketplace,Kochi,South
+R0259,142,11,Oil-Free Moisturiser 80ml,Moisturiser,2,The pump broke on the second day.,2025-10-24,Website,Kolkata,East
+R0260,4111,6,Onion Hair Oil 150ml,Hair Oil,1,Strong onion smell stays in the hair.,2026-03-02,App,Bengaluru,South
+R0261,6923,6,Onion Hair Oil 150ml,Hair Oil,2,"Too sticky, needs two washes to remove.",2026-06-17,Quick Commerce,Chennai,South
+R0262,4361,15,Charcoal Face Wash for Men 100ml,Men's Grooming,2,No beard growth even after six weeks.,2026-03-17,Website,Ahmedabad,West
+R0263,7312,3,Ubtan Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-06-29,Offline Retail,Gurugram,North
+R0264,2063,6,Onion Hair Oil 150ml,Hair Oil,4,Non-sticky and washes off easily.,2025-12-16,Quick Commerce,Delhi,North
+R0265,554,3,Ubtan Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2025-10-24,App,Kolkata,East
+R0266,4937,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-04-08,Marketplace,Delhi,North
+R0267,4032,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-03-02,Website,Bhubaneswar,East
+R0268,4957,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Finally a sunscreen that doesn't make me look greasy in office.,2026-03-26,App,Hyderabad,South
+R0269,1319,3,Ubtan Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2025-11-24,Marketplace,Pune,West
+R0270,6816,13,Baby Shampoo 200ml,Baby Care,1,Order was delayed twice without any update.,2026-06-02,Website,Delhi,North
+R0271,7753,7,Onion Shampoo 250ml,Shampoo,2,Hair fall actually increased after switching to this.,2026-07-12,Marketplace,Delhi,North
+R0272,8665,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-08-16,Offline Retail,Kolkata,East
+R0273,5869,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-05-12,Website,Gurugram,North
+R0274,6349,9,10% Niacinamide Serum 30ml,Serum,1,Pilling under sunscreen and makeup.,2026-05-21,Website,Pune,West
+R0275,3766,3,Ubtan Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-02-22,Marketplace,Gurugram,North
+R0276,7588,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Too expensive for such a small tube, finishes in three weeks.",2026-07-01,Website,Kolkata,East
+R0277,4038,13,Baby Shampoo 200ml,Baby Care,2,Smell is stronger than other baby products.,2026-02-21,Marketplace,Chennai,South
+R0278,3768,11,Oil-Free Moisturiser 80ml,Moisturiser,3,"Too light for winter, my skin still feels dry.",2026-02-17,Website,Pune,West
+R0279,2590,8,Rice Water Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2025-12-26,Offline Retail,Bengaluru,South
+R0280,3958,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Finally a sunscreen that doesn't make me look greasy in office.,2026-03-01,Quick Commerce,Mumbai,West
+R0281,8728,13,Baby Shampoo 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-08-21,Marketplace,Gurugram,North
+R0282,1779,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2025-12-11,Marketplace,Bengaluru,South
+R0283,9751,1,Vitamin C Face Wash 100ml,Face Wash,1,The fragrance is too strong for sensitive skin.,2026-09-19,Quick Commerce,Ahmedabad,West
+R0284,5630,6,Onion Hair Oil 150ml,Hair Oil,4,Non-sticky and washes off easily.,2026-04-23,Website,Mumbai,West
+R0285,7625,14,Beard Growth Oil 30ml,Men's Grooming,2,Oil is greasy and the dropper leaks.,2026-07-06,Website,Gurugram,North
+R0286,7596,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-07-04,Offline Retail,Hyderabad,South
+R0287,2870,2,Tea Tree Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-01-18,Marketplace,Gurugram,North
+R0288,6825,3,Ubtan Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-06-10,Website,Hyderabad,South
+R0289,8748,15,Charcoal Face Wash for Men 100ml,Men's Grooming,3,The pump broke on the second day.,2026-08-12,Quick Commerce,Kolkata,East
+R0290,591,6,Onion Hair Oil 150ml,Hair Oil,1,"Bottle arrived leaking, half the product spilled in the box.",2025-11-03,App,Patna,East
+R0291,6429,6,Onion Hair Oil 150ml,Hair Oil,1,"Too sticky, needs two washes to remove.",2026-05-18,Website,Hyderabad,South
+R0292,1203,9,10% Niacinamide Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2025-11-13,Quick Commerce,Mumbai,West
+R0293,2437,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2025-12-29,Marketplace,Gurugram,North
+R0294,3604,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-02-18,Website,Bengaluru,South
+R0295,4981,10,Vitamin C Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-04-07,Offline Retail,Bengaluru,South
+R0296,8415,15,Charcoal Face Wash for Men 100ml,Men's Grooming,2,Oil is greasy and the dropper leaks.,2026-08-14,Quick Commerce,Noida,North
+R0297,6911,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,"Too expensive for such a small tube, finishes in three weeks.",2026-06-09,App,Mumbai,West
+R0298,3621,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-02-14,Marketplace,Mumbai,West
+R0299,3127,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,"Packaging looked tampered, seal was broken.",2026-01-25,Marketplace,Kolkata,East
+R0300,3717,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-02-14,Website,Delhi,North
+R0301,9491,10,Vitamin C Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-09-12,App,Delhi,North
+R0302,362,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2025-10-19,Website,Mumbai,West
+R0303,7360,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-07-01,App,Bengaluru,South
+R0304,5038,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2026-04-08,App,Jaipur,North
+R0305,2666,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well. Delivered in 12 minutes, super convenient.",2026-01-04,Quick Commerce,Bengaluru,South
+R0306,9195,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-09-03,Marketplace,Kochi,South
+R0307,260,9,10% Niacinamide Serum 30ml,Serum,1,"Packaging looked tampered, seal was broken.",2025-10-29,App,Ahmedabad,West
+R0308,9560,11,Oil-Free Moisturiser 80ml,Moisturiser,2,"Bottle arrived leaking, half the product spilled in the box.",2026-09-21,Marketplace,Delhi,North
+R0309,6594,9,10% Niacinamide Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-06-08,App,Mumbai,West
+R0310,3588,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2026-02-19,App,Lucknow,North
+R0311,2055,2,Tea Tree Face Wash 100ml,Face Wash,1,"Makes my skin very dry after washing, had to use moisturiser immediately.",2025-12-15,Website,Ahmedabad,West
+R0312,6820,9,10% Niacinamide Serum 30ml,Serum,3,"No visible results even after a month, overhyped.",2026-06-06,Marketplace,Chennai,South
+R0313,7870,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2026-07-23,Quick Commerce,Bhubaneswar,East
+R0314,3253,3,Ubtan Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-01-26,Quick Commerce,Chennai,South
+R0315,5587,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-04-24,App,Bengaluru,South
+R0316,3972,7,Onion Shampoo 250ml,Shampoo,2,"Too much fragrance, gives me a headache.",2026-02-23,Quick Commerce,Mumbai,West
+R0317,4326,10,Vitamin C Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-03-12,Offline Retail,Mumbai,West
+R0318,4181,9,10% Niacinamide Serum 30ml,Serum,3,"No visible results even after a month, overhyped.",2026-03-09,Website,Patna,East
+R0319,9856,1,Vitamin C Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-09-30,Website,Chennai,South
+R0320,1439,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-11-18,Website,Jaipur,North
+R0321,7022,3,Ubtan Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-06-16,App,Mumbai,West
+R0322,9125,6,Onion Hair Oil 150ml,Hair Oil,3,Strong onion smell stays in the hair.,2026-09-12,Quick Commerce,Kolkata,East
+R0323,889,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2025-11-02,Website,Kolkata,East
+R0324,9387,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well. Delivered in 12 minutes, super convenient.",2026-09-07,Quick Commerce,Lucknow,North
+R0325,4194,7,Onion Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-02-26,Marketplace,Hyderabad,South
+R0326,5912,2,Tea Tree Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-05-02,Marketplace,Patna,East
+R0327,5565,10,Vitamin C Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-04-29,App,Delhi,North
+R0328,8553,7,Onion Shampoo 250ml,Shampoo,3,Made my scalp itchy and dry.,2026-08-18,Marketplace,Bhubaneswar,East
+R0329,968,6,Onion Hair Oil 150ml,Hair Oil,2,Strong onion smell stays in the hair.,2025-11-06,Website,Kochi,South
+R0330,3817,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-02-28,Website,Jaipur,North
+R0331,1450,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2025-11-22,Website,Chennai,South
+R0332,792,11,Oil-Free Moisturiser 80ml,Moisturiser,1,Breaks me out around the nose.,2025-11-05,Offline Retail,Pune,West
+R0333,8470,6,Onion Hair Oil 150ml,Hair Oil,1,Didn't see any change in hair fall after two months.,2026-08-15,App,Hyderabad,South
+R0334,9918,7,Onion Shampoo 250ml,Shampoo,2,"Too much fragrance, gives me a headache.",2026-10-07,Marketplace,Ahmedabad,West
+R0335,6253,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-05-16,App,Bengaluru,South
+R0336,2384,3,Ubtan Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2025-12-30,Website,Delhi,North
+R0337,151,3,Ubtan Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2025-10-13,App,Pune,West
+R0338,3868,13,Baby Shampoo 200ml,Baby Care,2,"Lotion is a bit runny, spills easily.",2026-02-13,App,Mumbai,West
+R0339,8920,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-08-29,App,Delhi,North
+R0340,3869,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,3,"Too expensive for such a small tube, finishes in three weeks.",2026-02-26,Marketplace,Pune,West
+R0341,4954,1,Vitamin C Face Wash 100ml,Face Wash,3,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-04-01,Marketplace,Bhubaneswar,East
+R0342,1686,7,Onion Shampoo 250ml,Shampoo,1,Hair fall actually increased after switching to this.,2025-11-24,Website,Bhubaneswar,East
+R0343,8446,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-08-18,App,Kochi,South
+R0344,3727,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-02-12,Marketplace,Delhi,North
+R0345,5850,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,1,"In Kochi weather this turns oily and sticky, not matte at all.",2026-05-09,Website,Hyderabad,South
+R0346,8871,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-08-24,Website,Bengaluru,South
+R0347,9826,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-10-02,Website,Gurugram,North
+R0348,2414,10,Vitamin C Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2025-12-24,Website,Patna,East
+R0349,119,9,10% Niacinamide Serum 30ml,Serum,3,Pilling under sunscreen and makeup.,2025-10-07,Website,Chennai,South
+R0350,2732,2,Tea Tree Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-01-07,App,Kolkata,East
+R0351,8731,9,10% Niacinamide Serum 30ml,Serum,3,Caused tingling and redness on first use.,2026-08-14,Website,Bengaluru,South
+R0352,9652,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-09-26,App,Delhi,North
+R0353,216,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2025-10-20,App,Kolkata,East
+R0354,9962,11,Oil-Free Moisturiser 80ml,Moisturiser,2,Breaks me out around the nose.,2026-09-26,Marketplace,Delhi,North
+R0355,7755,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-07-09,App,Lucknow,North
+R0356,9600,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2026-09-27,App,Gurugram,North
+R0357,4160,10,Vitamin C Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-03-06,Website,Bengaluru,South
+R0358,4095,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-03-01,Website,Delhi,North
+R0359,9991,12,Baby Lotion 200ml,Baby Care,1,Smell is stronger than other baby products.,2026-09-26,App,Mumbai,West
+R0360,8123,9,10% Niacinamide Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-07-23,Quick Commerce,Noida,North
+R0361,8884,11,Oil-Free Moisturiser 80ml,Moisturiser,2,Breaks me out around the nose.,2026-08-27,Marketplace,Bengaluru,South
+R0362,7897,1,Vitamin C Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-07-16,App,Bengaluru,South
+R0363,6535,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,3,"Too expensive for such a small tube, finishes in three weeks.",2026-06-07,Marketplace,Delhi,North
+R0364,8295,9,10% Niacinamide Serum 30ml,Serum,1,"No visible results even after a month, overhyped.",2026-07-29,App,Bengaluru,South
+R0365,8703,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-08-24,Marketplace,Gurugram,North
+R0366,2553,11,Oil-Free Moisturiser 80ml,Moisturiser,3,"Too light for winter, my skin still feels dry.",2026-01-08,App,Delhi,North
+R0367,4264,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-03-16,Quick Commerce,Bengaluru,South
+R0368,6361,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,The pump broke on the second day.,2026-05-28,App,Pune,West
+R0369,1827,9,10% Niacinamide Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2025-12-07,Offline Retail,Noida,North
+R0370,5947,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-05-09,App,Kolkata,East
+R0371,6840,8,Rice Water Shampoo 250ml,Shampoo,2,"Too much fragrance, gives me a headache.",2026-06-16,Offline Retail,Gurugram,North
+R0372,8080,1,Vitamin C Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-07-25,Website,Hyderabad,South
+R0373,5163,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-04-12,Marketplace,Kochi,South
+R0374,7158,14,Beard Growth Oil 30ml,Men's Grooming,2,Oil is greasy and the dropper leaks.,2026-06-26,Website,Lucknow,North
+R0375,7689,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-07-15,Marketplace,Bhubaneswar,East
+R0376,4604,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-03-27,App,Delhi,North
+R0377,9323,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2026-09-16,Website,Chennai,South
+R0378,7352,3,Ubtan Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-07-05,Website,Gurugram,North
+R0379,358,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-10-24,Website,Bengaluru,South
+R0380,1605,6,Onion Hair Oil 150ml,Hair Oil,4,Non-sticky and washes off easily.,2025-11-24,Quick Commerce,Delhi,North
+R0381,8487,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-08-02,Website,Lucknow,North
+R0382,349,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,1,Leaves a white cast on my skin tone.,2025-10-28,Website,Bhubaneswar,East
+R0383,6835,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-06-08,Marketplace,Lucknow,North
+R0384,3618,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-02-10,App,Gurugram,North
+R0385,932,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2025-11-13,Website,Gurugram,North
+R0386,4223,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-03-06,Website,Ahmedabad,West
+R0387,6900,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-06-10,Marketplace,Chennai,South
+R0388,512,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2025-10-25,Marketplace,Mumbai,West
+R0389,5179,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-04-09,App,Lucknow,North
+R0390,7613,6,Onion Hair Oil 150ml,Hair Oil,2,Didn't see any change in hair fall after two months.,2026-07-06,Website,Jaipur,North
+R0391,1556,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2025-12-05,Marketplace,Gurugram,North
+R0392,2090,12,Baby Lotion 200ml,Baby Care,2,Smell is stronger than other baby products.,2025-12-25,Marketplace,Delhi,North
+R0393,416,14,Beard Growth Oil 30ml,Men's Grooming,1,No beard growth even after six weeks.,2025-10-31,Offline Retail,Jaipur,North
+R0394,2494,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-12-28,Marketplace,Mumbai,West
+R0395,1530,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2025-12-04,Website,Mumbai,West
+R0396,7898,9,10% Niacinamide Serum 30ml,Serum,1,Caused tingling and redness on first use.,2026-07-24,App,Bhubaneswar,East
+R0397,5492,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-04-29,App,Delhi,North
+R0398,9243,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-08-31,Quick Commerce,Delhi,North
+R0399,5191,13,Baby Shampoo 200ml,Baby Care,3,"Delivery took 9 days, very late.",2026-04-13,Website,Jaipur,North
+R0400,8785,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-08-31,Website,Pune,West
+R0401,6462,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-06-02,Offline Retail,Delhi,North
+R0402,5263,7,Onion Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-04-14,App,Lucknow,North
+R0403,428,3,Ubtan Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2025-11-04,Offline Retail,Kochi,South
+R0404,5644,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Finally a sunscreen that doesn't make me look greasy in office.,2026-04-21,Website,Ahmedabad,West
+R0405,1717,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Packaging looked tampered, seal was broken.",2025-11-29,Marketplace,Delhi,North
+R0406,3236,3,Ubtan Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-02-06,Marketplace,Delhi,North
+R0407,3796,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-02-25,Marketplace,Mumbai,West
+R0408,7,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2025-10-07,Marketplace,Chennai,South
+R0409,3978,10,Vitamin C Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-03-04,Website,Pune,West
+R0410,4340,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-03-05,Marketplace,Chennai,South
+R0411,5670,6,Onion Hair Oil 150ml,Hair Oil,4,Hair fall has reduced noticeably after a month.,2026-04-25,Marketplace,Delhi,North
+R0412,2896,3,Ubtan Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-01-13,App,Kolkata,East
+R0413,5571,10,Vitamin C Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2026-04-24,Marketplace,Pune,West
+R0414,1135,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2025-11-11,App,Delhi,North
+R0415,1418,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2025-11-18,App,Hyderabad,South
+R0416,5269,7,Onion Shampoo 250ml,Shampoo,5,"Hair fall reduced after regular use with the oil. Delivered in 12 minutes, super convenient.",2026-04-04,Quick Commerce,Delhi,North
+R0417,5813,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-05-05,App,Noida,North
+R0418,119,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2025-10-15,Website,Chennai,South
+R0419,4244,9,10% Niacinamide Serum 30ml,Serum,2,Caused tingling and redness on first use.,2026-03-06,Marketplace,Patna,East
+R0420,3495,8,Rice Water Shampoo 250ml,Shampoo,2,"Too much fragrance, gives me a headache.",2026-02-16,Quick Commerce,Jaipur,North
+R0421,8976,2,Tea Tree Face Wash 100ml,Face Wash,3,The fragrance is too strong for sensitive skin.,2026-08-30,App,Bengaluru,South
+R0422,6511,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-05-28,Marketplace,Kolkata,East
+R0423,2781,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2026-01-19,Website,Mumbai,West
+R0424,5315,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-04-12,Marketplace,Noida,North
+R0425,4991,8,Rice Water Shampoo 250ml,Shampoo,1,Cap was loose and the product leaked during delivery.,2026-04-03,Marketplace,Gurugram,North
+R0426,9278,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-09-16,Marketplace,Bhubaneswar,East
+R0427,5918,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-05-01,Quick Commerce,Mumbai,West
+R0428,6984,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-06-19,Offline Retail,Delhi,North
+R0429,5384,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-04-26,App,Bhubaneswar,East
+R0430,254,1,Vitamin C Face Wash 100ml,Face Wash,1,The fragrance is too strong for sensitive skin.,2025-10-13,Marketplace,Chennai,South
+R0431,239,12,Baby Lotion 200ml,Baby Care,4,"Very gentle on my baby's skin, no rashes.",2025-10-22,Marketplace,Bengaluru,South
+R0432,1230,12,Baby Lotion 200ml,Baby Care,2,Smell is stronger than other baby products.,2025-11-06,Marketplace,Delhi,North
+R0433,5205,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-04-17,App,Lucknow,North
+R0434,2095,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2025-12-13,Quick Commerce,Lucknow,North
+R0435,9623,10,Vitamin C Serum 30ml,Serum,2,The pump broke on the second day.,2026-09-17,Marketplace,Kolkata,East
+R0436,5820,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Too expensive for such a small tube, finishes in three weeks.",2026-05-04,App,Jaipur,North
+R0437,9737,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,3,The pump broke on the second day.,2026-09-18,Offline Retail,Gurugram,North
+R0438,8747,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2026-08-16,Website,Chennai,South
+R0439,1125,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2025-11-12,App,Kolkata,East
+R0440,5564,2,Tea Tree Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-05-01,Marketplace,Kochi,South
+R0441,7797,11,Oil-Free Moisturiser 80ml,Moisturiser,3,"Too light for winter, my skin still feels dry.",2026-07-22,Quick Commerce,Delhi,North
+R0442,233,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-10-13,Marketplace,Mumbai,West
+R0443,1418,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2025-11-27,App,Hyderabad,South
+R0444,2133,9,10% Niacinamide Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2025-12-25,Website,Jaipur,North
+R0445,3866,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well. Got it the same evening I ordered.",2026-02-20,Quick Commerce,Mumbai,West
+R0446,2190,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2025-12-19,Website,Mumbai,West
+R0447,9351,9,10% Niacinamide Serum 30ml,Serum,2,Caused tingling and redness on first use.,2026-09-04,App,Hyderabad,South
+R0448,4438,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-03-13,Website,Delhi,North
+R0449,947,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2025-11-15,Quick Commerce,Gurugram,North
+R0450,9543,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-09-10,Offline Retail,Pune,West
+R0451,2309,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2025-12-23,Marketplace,Hyderabad,South
+R0452,8279,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-08-03,Marketplace,Bengaluru,South
+R0453,7989,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-07-29,Marketplace,Mumbai,West
+R0454,2337,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2025-12-28,Website,Gurugram,North
+R0455,2579,9,10% Niacinamide Serum 30ml,Serum,2,Caused tingling and redness on first use.,2025-12-27,Marketplace,Delhi,North
+R0456,3751,9,10% Niacinamide Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-02-14,App,Bengaluru,South
+R0457,4291,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-03-05,Marketplace,Jaipur,North
+R0458,2079,1,Vitamin C Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2025-12-23,App,Bengaluru,South
+R0459,4343,13,Baby Shampoo 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-03-11,Website,Noida,North
+R0460,5721,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-04-25,Website,Mumbai,West
+R0461,7823,15,Charcoal Face Wash for Men 100ml,Men's Grooming,3,The pump broke on the second day.,2026-07-26,App,Kolkata,East
+R0462,3284,3,Ubtan Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-01-25,Website,Mumbai,West
+R0463,5020,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-04-11,Offline Retail,Bengaluru,South
+R0464,7448,12,Baby Lotion 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-07-07,App,Bengaluru,South
+R0465,7000,10,Vitamin C Serum 30ml,Serum,2,"No visible results even after a month, overhyped.",2026-06-14,App,Jaipur,North
+R0466,5647,12,Baby Lotion 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-04-26,Marketplace,Bengaluru,South
+R0467,8704,10,Vitamin C Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2026-08-13,App,Lucknow,North
+R0468,6409,7,Onion Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-05-31,Website,Delhi,North
+R0469,3721,6,Onion Hair Oil 150ml,Hair Oil,4,Non-sticky and washes off easily.,2026-02-14,Marketplace,Kolkata,East
+R0470,543,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2025-11-03,Website,Pune,West
+R0471,5415,9,10% Niacinamide Serum 30ml,Serum,2,Pilling under sunscreen and makeup.,2026-04-23,App,Gurugram,North
+R0472,8909,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip. Delivered in 12 minutes, super convenient.",2026-08-28,Quick Commerce,Delhi,North
+R0473,811,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2025-11-09,Marketplace,Mumbai,West
+R0474,953,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-11-16,Website,Patna,East
+R0475,4976,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2026-03-24,Website,Delhi,North
+R0476,2167,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2025-12-20,App,Ahmedabad,West
+R0477,4996,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-04-04,Marketplace,Pune,West
+R0478,7180,13,Baby Shampoo 200ml,Baby Care,1,"Lotion is a bit runny, spills easily.",2026-06-20,Quick Commerce,Delhi,North
+R0479,8540,14,Beard Growth Oil 30ml,Men's Grooming,2,No beard growth even after six weeks.,2026-08-06,Marketplace,Hyderabad,South
+R0480,1090,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-11-14,Quick Commerce,Kolkata,East
+R0481,1828,8,Rice Water Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2025-12-10,Website,Bengaluru,South
+R0482,96,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,3,Leaves a white cast on my skin tone.,2025-10-18,Marketplace,Delhi,North
+R0483,10092,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-10-11,Website,Kochi,South
+R0484,837,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-11-01,Offline Retail,Pune,West
+R0485,2147,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2025-12-10,Marketplace,Chennai,South
+R0486,6682,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-06-09,Marketplace,Ahmedabad,West
+R0487,684,13,Baby Shampoo 200ml,Baby Care,4,Mild smell and no tears during bath time.,2025-11-11,App,Ahmedabad,West
+R0488,4277,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-03-03,Quick Commerce,Kolkata,East
+R0489,6347,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-05-22,Marketplace,Gurugram,North
+R0490,1846,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2025-12-12,App,Jaipur,North
+R0491,9677,9,10% Niacinamide Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-10-01,Website,Ahmedabad,West
+R0492,5990,1,Vitamin C Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-05-07,App,Lucknow,North
+R0493,3150,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-01-22,App,Gurugram,North
+R0494,8697,7,Onion Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-08-23,Offline Retail,Gurugram,North
+R0495,9545,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,1,Leaves a white cast on my skin tone.,2026-09-12,Marketplace,Gurugram,North
+R0496,8340,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-08-14,Offline Retail,Kolkata,East
+R0497,6435,10,Vitamin C Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2026-05-22,Website,Noida,North
+R0498,1106,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2025-11-20,Website,Kochi,South
+R0499,4949,7,Onion Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-03-28,Marketplace,Lucknow,North
+R0500,3401,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,1,"Too greasy for the humid weather here, melts off by noon.",2026-02-06,Website,Bengaluru,South
+R0501,2013,10,Vitamin C Serum 30ml,Serum,3,Caused tingling and redness on first use.,2025-12-14,App,Bengaluru,South
+R0502,5446,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-04-14,App,Bhubaneswar,East
+R0503,9924,3,Ubtan Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use. Got it the same evening I ordered.,2026-10-04,Quick Commerce,Mumbai,West
+R0504,4642,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-03-26,Marketplace,Kolkata,East
+R0505,7596,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2026-07-05,Offline Retail,Hyderabad,South
+R0506,8836,15,Charcoal Face Wash for Men 100ml,Men's Grooming,1,"Packaging looked tampered, seal was broken.",2026-08-21,Quick Commerce,Delhi,North
+R0507,2823,3,Ubtan Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use. Got it the same evening I ordered.,2026-01-05,Quick Commerce,Kochi,South
+R0508,8719,2,Tea Tree Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-08-28,App,Mumbai,West
+R0509,7419,15,Charcoal Face Wash for Men 100ml,Men's Grooming,1,Oil is greasy and the dropper leaks.,2026-06-30,App,Gurugram,North
+R0510,1087,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2025-11-19,Website,Gurugram,North
+R0511,714,1,Vitamin C Face Wash 100ml,Face Wash,3,The fragrance is too strong for sensitive skin.,2025-10-29,Website,Hyderabad,South
+R0512,3027,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-01-18,App,Kolkata,East
+R0513,2507,11,Oil-Free Moisturiser 80ml,Moisturiser,2,"Too light for winter, my skin still feels dry.",2025-12-30,App,Mumbai,West
+R0514,660,6,Onion Hair Oil 150ml,Hair Oil,4,Non-sticky and washes off easily.,2025-11-02,Offline Retail,Mumbai,West
+R0515,6887,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Finally a sunscreen that doesn't make me look greasy in office.,2026-06-16,App,Bengaluru,South
+R0516,6201,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-05-15,Marketplace,Delhi,North
+R0517,3499,14,Beard Growth Oil 30ml,Men's Grooming,3,The pump broke on the second day.,2026-02-08,Marketplace,Gurugram,North
+R0518,10065,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-10-14,Website,Delhi,North
+R0519,4092,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-03-07,Marketplace,Bengaluru,South
+R0520,7830,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-07-21,App,Delhi,North
+R0521,3105,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-01-17,App,Bhubaneswar,East
+R0522,5532,12,Baby Lotion 200ml,Baby Care,1,"Lotion is a bit runny, spills easily.",2026-04-24,Website,Gurugram,North
+R0523,2304,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,3,"Too expensive for such a small tube, finishes in three weeks.",2025-12-27,Website,Jaipur,North
+R0524,6414,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-05-24,App,Kochi,South
+R0525,7372,9,10% Niacinamide Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2026-07-03,Marketplace,Kolkata,East
+R0526,3323,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-02-07,Marketplace,Delhi,North
+R0527,9422,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-09-13,Marketplace,Mumbai,West
+R0528,5278,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-04-12,Website,Mumbai,West
+R0529,2789,12,Baby Lotion 200ml,Baby Care,5,Mild smell and no tears during bath time. Got it the same evening I ordered.,2026-01-08,Quick Commerce,Gurugram,North
+R0530,8049,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-07-30,Marketplace,Mumbai,West
+R0531,9942,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2026-10-09,App,Delhi,North
+R0532,8370,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-08-03,Marketplace,Delhi,North
+R0533,7946,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use. Got it the same evening I ordered.,2026-07-18,Quick Commerce,Noida,North
+R0534,6171,6,Onion Hair Oil 150ml,Hair Oil,4,Hair fall has reduced noticeably after a month.,2026-05-18,Marketplace,Noida,North
+R0535,6330,12,Baby Lotion 200ml,Baby Care,4,"Very gentle on my baby's skin, no rashes.",2026-05-16,App,Delhi,North
+R0536,6868,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-06-13,Marketplace,Hyderabad,South
+R0537,7699,6,Onion Hair Oil 150ml,Hair Oil,1,Strong onion smell stays in the hair.,2026-07-06,App,Mumbai,West
+R0538,9460,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-09-22,Marketplace,Delhi,North
+R0539,1819,2,Tea Tree Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2025-12-14,Website,Bhubaneswar,East
+R0540,5333,1,Vitamin C Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-04-24,Quick Commerce,Noida,North
+R0541,7271,13,Baby Shampoo 200ml,Baby Care,1,"Packaging looked tampered, seal was broken.",2026-06-24,App,Bengaluru,South
+R0542,1455,13,Baby Shampoo 200ml,Baby Care,2,"Bottle arrived leaking, half the product spilled in the box.",2025-11-22,Marketplace,Kolkata,East
+R0543,7936,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-07-27,Website,Chennai,South
+R0544,129,1,Vitamin C Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2025-10-10,App,Chennai,South
+R0545,5520,10,Vitamin C Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-04-21,App,Delhi,North
+R0546,9792,1,Vitamin C Face Wash 100ml,Face Wash,3,The fragrance is too strong for sensitive skin.,2026-10-06,Offline Retail,Mumbai,West
+R0547,5722,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-05-04,Website,Mumbai,West
+R0548,5329,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2026-04-12,App,Gurugram,North
+R0549,3808,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-02-12,Offline Retail,Jaipur,North
+R0550,6504,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-05-27,Website,Lucknow,North
+R0551,1703,10,Vitamin C Serum 30ml,Serum,3,"Delivery took 9 days, very late.",2025-11-27,Marketplace,Jaipur,North
+R0552,1570,9,10% Niacinamide Serum 30ml,Serum,1,Pilling under sunscreen and makeup.,2025-11-23,App,Ahmedabad,West
+R0553,6444,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-05-23,Marketplace,Pune,West
+R0554,9325,3,Ubtan Face Wash 100ml,Face Wash,1,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-09-14,App,Gurugram,North
+R0555,8516,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-08-09,App,Chennai,South
+R0556,1978,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2025-12-05,Website,Kolkata,East
+R0557,7397,9,10% Niacinamide Serum 30ml,Serum,2,Caused tingling and redness on first use.,2026-07-04,Marketplace,Gurugram,North
+R0558,2316,2,Tea Tree Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-01-01,Website,Kochi,South
+R0559,8492,3,Ubtan Face Wash 100ml,Face Wash,3,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-08-11,Offline Retail,Gurugram,North
+R0560,5599,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,3,Leaves a white cast on my skin tone.,2026-05-01,App,Kolkata,East
+R0561,2837,1,Vitamin C Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-01-13,Website,Hyderabad,South
+R0562,112,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,The pump broke on the second day.,2025-10-23,App,Gurugram,North
+R0563,4847,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-04-02,Website,Ahmedabad,West
+R0564,2803,7,Onion Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-01-06,Marketplace,Mumbai,West
+R0565,6346,2,Tea Tree Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-06-01,Marketplace,Pune,West
+R0566,9647,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-09-27,Website,Chennai,South
+R0567,4915,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-04-06,App,Kolkata,East
+R0568,6460,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-05-28,App,Kolkata,East
+R0569,2632,6,Onion Hair Oil 150ml,Hair Oil,2,"Delivery took 9 days, very late.",2026-01-06,Marketplace,Gurugram,North
+R0570,1718,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,"Lightweight and works well under makeup. Delivered in 12 minutes, super convenient.",2025-12-10,Quick Commerce,Patna,East
+R0571,5268,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,2,"In Kochi weather this turns oily and sticky, not matte at all.",2026-04-04,App,Hyderabad,South
+R0572,8497,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-08-06,Website,Hyderabad,South
+R0573,7113,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,3,Leaves a white cast on my skin tone.,2026-06-27,Marketplace,Kolkata,East
+R0574,8768,3,Ubtan Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-08-25,Website,Kochi,South
+R0575,2391,1,Vitamin C Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2025-12-29,Offline Retail,Delhi,North
+R0576,7449,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-07-06,App,Mumbai,West
+R0577,3591,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer. Delivered in 12 minutes, super convenient.",2026-02-14,Quick Commerce,Chennai,South
+R0578,2678,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-01-11,Offline Retail,Jaipur,North
+R0579,7086,10,Vitamin C Serum 30ml,Serum,2,Pilling under sunscreen and makeup.,2026-06-20,Offline Retail,Mumbai,West
+R0580,1470,10,Vitamin C Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2025-11-17,Marketplace,Kochi,South
+R0581,10119,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-10-05,Website,Hyderabad,South
+R0582,8492,9,10% Niacinamide Serum 30ml,Serum,1,"No visible results even after a month, overhyped.",2026-08-07,Offline Retail,Gurugram,North
+R0583,187,9,10% Niacinamide Serum 30ml,Serum,3,Cap was loose and the product leaked during delivery.,2025-10-25,Offline Retail,Mumbai,West
+R0584,1539,11,Oil-Free Moisturiser 80ml,Moisturiser,1,Breaks me out around the nose.,2025-11-27,Quick Commerce,Delhi,North
+R0585,4138,1,Vitamin C Face Wash 100ml,Face Wash,2,Caused small breakouts on my chin.,2026-02-26,App,Gurugram,North
+R0586,5776,2,Tea Tree Face Wash 100ml,Face Wash,2,"Packaging looked tampered, seal was broken.",2026-04-24,Website,Mumbai,West
+R0587,1464,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-11-14,Marketplace,Kolkata,East
+R0588,7718,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-07-09,App,Hyderabad,South
+R0589,2444,2,Tea Tree Face Wash 100ml,Face Wash,1,The fragrance is too strong for sensitive skin.,2025-12-27,Marketplace,Delhi,North
+R0590,8308,12,Baby Lotion 200ml,Baby Care,5,Mild smell and no tears during bath time.,2026-08-06,Website,Bengaluru,South
+R0591,3347,3,Ubtan Face Wash 100ml,Face Wash,1,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-02-05,Offline Retail,Bengaluru,South
+R0592,1967,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2025-12-05,Marketplace,Kolkata,East
+R0593,1849,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2025-12-03,Marketplace,Lucknow,North
+R0594,4645,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2026-03-23,Website,Delhi,North
+R0595,9794,6,Onion Hair Oil 150ml,Hair Oil,4,Hair fall has reduced noticeably after a month.,2026-09-28,Website,Delhi,North
+R0596,9679,8,Rice Water Shampoo 250ml,Shampoo,1,Made my scalp itchy and dry.,2026-09-28,App,Bengaluru,South
+R0597,404,13,Baby Shampoo 200ml,Baby Care,2,"Lotion is a bit runny, spills easily.",2025-10-26,App,Noida,North
+R0598,4012,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-02-21,App,Delhi,North
+R0599,4614,9,10% Niacinamide Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-03-20,Quick Commerce,Lucknow,North
+R0600,701,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-11-08,Website,Pune,West
+R0601,1191,2,Tea Tree Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2025-11-17,Marketplace,Noida,North
+R0602,9762,11,Oil-Free Moisturiser 80ml,Moisturiser,3,Cap was loose and the product leaked during delivery.,2026-09-24,App,Delhi,North
+R0603,5965,13,Baby Shampoo 200ml,Baby Care,2,"Lotion is a bit runny, spills easily.",2026-05-12,Marketplace,Mumbai,West
+R0604,6625,7,Onion Shampoo 250ml,Shampoo,4,"Lathers well and a small amount is enough. Delivered in 12 minutes, super convenient.",2026-05-25,Quick Commerce,Ahmedabad,West
+R0605,2982,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-01-10,Website,Delhi,North
+R0606,10151,1,Vitamin C Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-10-06,Offline Retail,Chennai,South
+R0607,8531,10,Vitamin C Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-08-04,Marketplace,Delhi,North
+R0608,6384,9,10% Niacinamide Serum 30ml,Serum,1,The pump broke on the second day.,2026-05-17,Website,Mumbai,West
+R0609,5339,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,Leaves a white cast on my skin tone.,2026-04-16,Website,Bengaluru,South
+R0610,6015,2,Tea Tree Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-05-07,Quick Commerce,Ahmedabad,West
+R0611,6545,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-06-03,Marketplace,Bengaluru,South
+R0612,918,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2025-11-08,Website,Bengaluru,South
+R0613,8290,11,Oil-Free Moisturiser 80ml,Moisturiser,2,Breaks me out around the nose.,2026-08-10,Quick Commerce,Chennai,South
+R0614,6185,10,Vitamin C Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-05-16,Offline Retail,Gurugram,North
+R0615,9600,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-09-16,App,Gurugram,North
+R0616,9399,15,Charcoal Face Wash for Men 100ml,Men's Grooming,1,No beard growth even after six weeks.,2026-09-08,Website,Bhubaneswar,East
+R0617,4357,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-03-03,Website,Jaipur,North
+R0618,7813,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-07-21,App,Noida,North
+R0619,6893,6,Onion Hair Oil 150ml,Hair Oil,1,"Too sticky, needs two washes to remove.",2026-06-07,Marketplace,Chennai,South
+R0620,3765,12,Baby Lotion 200ml,Baby Care,4,Mild smell and no tears during bath time.,2026-02-18,App,Delhi,North
+R0621,159,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2025-10-21,Offline Retail,Delhi,North
+R0622,9911,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-10-02,App,Kolkata,East
+R0623,5629,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-04-26,Marketplace,Mumbai,West
+R0624,1697,3,Ubtan Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2025-12-03,Quick Commerce,Kochi,South
+R0625,711,8,Rice Water Shampoo 250ml,Shampoo,2,Hair fall actually increased after switching to this.,2025-11-10,Marketplace,Lucknow,North
+R0626,9165,9,10% Niacinamide Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2026-09-08,Website,Bengaluru,South
+R0627,12,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2025-10-11,Marketplace,Lucknow,North
+R0628,4514,1,Vitamin C Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-03-15,Website,Bhubaneswar,East
+R0629,3371,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-02-08,Website,Kolkata,East
+R0630,2169,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2025-12-25,Website,Noida,North
+R0631,4869,13,Baby Shampoo 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-04-01,Offline Retail,Mumbai,West
+R0632,5975,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,1,Cap was loose and the product leaked during delivery.,2026-05-05,Website,Mumbai,West
+R0633,5408,8,Rice Water Shampoo 250ml,Shampoo,1,"Too much fragrance, gives me a headache.",2026-04-27,Marketplace,Chennai,South
+R0634,5404,1,Vitamin C Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-04-21,Website,Jaipur,North
+R0635,6504,3,Ubtan Face Wash 100ml,Face Wash,2,The fragrance is too strong for sensitive skin.,2026-05-22,Website,Lucknow,North
+R0636,6634,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-06-08,Marketplace,Noida,North
+R0637,658,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2025-11-06,Marketplace,Kolkata,East
+R0638,1555,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2025-11-29,App,Bhubaneswar,East
+R0639,8182,8,Rice Water Shampoo 250ml,Shampoo,2,Hair fall actually increased after switching to this.,2026-07-28,Quick Commerce,Mumbai,West
+R0640,1306,10,Vitamin C Serum 30ml,Serum,2,"Packaging looked tampered, seal was broken.",2025-11-16,Website,Mumbai,West
+R0641,2530,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-01-09,Website,Delhi,North
+R0642,6621,12,Baby Lotion 200ml,Baby Care,4,Mild smell and no tears during bath time.,2026-06-01,Marketplace,Pune,West
+R0643,8175,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far. Got it the same evening I ordered.",2026-08-02,Quick Commerce,Delhi,North
+R0644,4437,3,Ubtan Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-03-21,App,Ahmedabad,West
+R0645,9435,7,Onion Shampoo 250ml,Shampoo,2,"Too much fragrance, gives me a headache.",2026-09-16,Website,Mumbai,West
+R0646,9931,1,Vitamin C Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-10-06,App,Noida,North
+R0647,5882,15,Charcoal Face Wash for Men 100ml,Men's Grooming,3,Oil is greasy and the dropper leaks.,2026-05-04,Marketplace,Chennai,South
+R0648,8302,2,Tea Tree Face Wash 100ml,Face Wash,1,Caused small breakouts on my chin.,2026-08-12,Website,Delhi,North
+R0649,1824,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2025-12-07,Marketplace,Delhi,North
+R0650,2900,8,Rice Water Shampoo 250ml,Shampoo,1,Hair fall actually increased after switching to this.,2026-01-09,Marketplace,Kolkata,East
+R0651,787,1,Vitamin C Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2025-11-10,Offline Retail,Delhi,North
+R0652,3871,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-02-26,App,Gurugram,North
+R0653,7995,7,Onion Shampoo 250ml,Shampoo,2,"Too much fragrance, gives me a headache.",2026-08-01,App,Pune,West
+R0654,7541,3,Ubtan Face Wash 100ml,Face Wash,4,"Lovely fragrance and a little goes a long way. Delivered in 12 minutes, super convenient.",2026-07-06,Quick Commerce,Gurugram,North
+R0655,3393,6,Onion Hair Oil 150ml,Hair Oil,1,"Too sticky, needs two washes to remove.",2026-02-10,App,Delhi,North
+R0656,7150,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-06-22,Offline Retail,Ahmedabad,West
+R0657,8169,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-08-02,App,Mumbai,West
+R0658,607,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2025-11-07,App,Mumbai,West
+R0659,4344,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-03-17,App,Delhi,North
+R0660,7901,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"In Kochi weather this turns oily and sticky, not matte at all.",2026-07-21,App,Bengaluru,South
+R0661,7554,11,Oil-Free Moisturiser 80ml,Moisturiser,3,Breaks me out around the nose.,2026-07-16,Quick Commerce,Gurugram,North
+R0662,3692,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2026-02-11,Marketplace,Bengaluru,South
+R0663,4582,9,10% Niacinamide Serum 30ml,Serum,2,Cap was loose and the product leaked during delivery.,2026-03-21,Marketplace,Mumbai,West
+R0664,7773,3,Ubtan Face Wash 100ml,Face Wash,1,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-07-15,Offline Retail,Lucknow,North
+R0665,3377,3,Ubtan Face Wash 100ml,Face Wash,1,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-02-05,App,Mumbai,West
+R0666,8624,2,Tea Tree Face Wash 100ml,Face Wash,2,The fragrance is too strong for sensitive skin.,2026-08-18,App,Delhi,North
+R0667,8313,9,10% Niacinamide Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-07-30,Website,Bengaluru,South
+R0668,4966,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-04-07,Quick Commerce,Bhubaneswar,East
+R0669,3199,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-02-04,App,Patna,East
+R0670,6283,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-05-17,Marketplace,Jaipur,North
+R0671,222,8,Rice Water Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2025-10-16,Marketplace,Gurugram,North
+R0672,7337,13,Baby Shampoo 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-07-02,App,Pune,West
+R0673,7736,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-07-06,App,Lucknow,North
+R0674,364,1,Vitamin C Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2025-10-21,Marketplace,Pune,West
+R0675,7556,15,Charcoal Face Wash for Men 100ml,Men's Grooming,1,Oil is greasy and the dropper leaks.,2026-07-15,Offline Retail,Pune,West
+R0676,7204,10,Vitamin C Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2026-06-16,App,Mumbai,West
+R0677,6679,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-06-08,Marketplace,Kolkata,East
+R0678,9231,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-09-15,Marketplace,Mumbai,West
+R0679,1883,12,Baby Lotion 200ml,Baby Care,2,"Lotion is a bit runny, spills easily.",2025-12-14,Marketplace,Noida,North
+R0680,9710,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,Lightweight and works well under makeup.,2026-10-01,App,Mumbai,West
+R0681,432,2,Tea Tree Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2025-11-02,Marketplace,Pune,West
+R0682,9624,10,Vitamin C Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2026-09-26,Marketplace,Hyderabad,South
+R0683,9639,9,10% Niacinamide Serum 30ml,Serum,3,"No visible results even after a month, overhyped.",2026-09-27,App,Kochi,South
+R0684,5437,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-04-23,Offline Retail,Gurugram,North
+R0685,5725,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,1,"Bottle arrived leaking, half the product spilled in the box.",2026-05-08,App,Delhi,North
+R0686,1924,1,Vitamin C Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2025-12-18,App,Chennai,South
+R0687,6375,3,Ubtan Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-05-20,Website,Lucknow,North
+R0688,6216,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-05-16,Website,Noida,North
+R0689,3819,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-02-16,Marketplace,Bengaluru,South
+R0690,7898,9,10% Niacinamide Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-07-12,App,Bhubaneswar,East
+R0691,4718,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,3,"In Kochi weather this turns oily and sticky, not matte at all.",2026-03-17,Quick Commerce,Bengaluru,South
+R0692,168,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2025-10-23,App,Bengaluru,South
+R0693,632,13,Baby Shampoo 200ml,Baby Care,5,Mild smell and no tears during bath time.,2025-10-29,App,Ahmedabad,West
+R0694,7898,8,Rice Water Shampoo 250ml,Shampoo,1,"Packaging looked tampered, seal was broken.",2026-07-12,App,Bhubaneswar,East
+R0695,7076,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-06-12,Website,Patna,East
+R0696,6404,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"No white cast at all, blends in within seconds.",2026-05-26,App,Hyderabad,South
+R0697,9932,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-10-01,Quick Commerce,Gurugram,North
+R0698,3778,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-02-14,Marketplace,Gurugram,North
+R0699,5058,13,Baby Shampoo 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-04-08,Website,Jaipur,North
+R0700,2047,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2025-12-21,Website,Kolkata,East
+R0701,3626,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds. Got it the same evening I ordered.",2026-02-13,Quick Commerce,Delhi,North
+R0702,7282,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-07-01,Marketplace,Kolkata,East
+R0703,3841,3,Ubtan Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-02-25,Marketplace,Lucknow,North
+R0704,4589,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-03-22,Marketplace,Bengaluru,South
+R0705,2043,1,Vitamin C Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2025-12-13,Quick Commerce,Gurugram,North
+R0706,2574,9,10% Niacinamide Serum 30ml,Serum,4,Helped control oil and my pores look smaller.,2026-01-05,Marketplace,Delhi,North
+R0707,815,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all. Got it the same evening I ordered.",2025-10-29,Quick Commerce,Patna,East
+R0708,9977,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-10-12,Marketplace,Kochi,South
+R0709,9845,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-09-29,Website,Delhi,North
+R0710,8392,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-07-30,Marketplace,Gurugram,North
+R0711,7360,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-06-28,App,Bengaluru,South
+R0712,4858,10,Vitamin C Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2026-03-27,Website,Gurugram,North
+R0713,1515,10,Vitamin C Serum 30ml,Serum,2,"No visible results even after a month, overhyped.",2025-12-01,App,Gurugram,North
+R0714,9232,6,Onion Hair Oil 150ml,Hair Oil,5,"The smell is mild, not as strong as I expected from onion.",2026-09-12,Website,Gurugram,North
+R0715,3130,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-01-17,Marketplace,Delhi,North
+R0716,5653,3,Ubtan Face Wash 100ml,Face Wash,3,The fragrance is too strong for sensitive skin.,2026-05-02,App,Hyderabad,South
+R0717,5130,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-04-11,App,Delhi,North
+R0718,1959,10,Vitamin C Serum 30ml,Serum,2,"No visible results even after a month, overhyped.",2025-12-20,Marketplace,Pune,West
+R0719,6146,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-05-23,Website,Bengaluru,South
+R0720,6233,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Packaging looked tampered, seal was broken.",2026-05-27,App,Chennai,South
+R0721,7054,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,1,Leaves a white cast on my skin tone.,2026-06-11,App,Mumbai,West
+R0722,9162,7,Onion Shampoo 250ml,Shampoo,2,"Packaging looked tampered, seal was broken.",2026-09-03,App,Gurugram,North
+R0723,1209,11,Oil-Free Moisturiser 80ml,Moisturiser,2,"Too light for winter, my skin still feels dry.",2025-11-21,Website,Bengaluru,South
+R0724,1885,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2025-12-04,App,Kolkata,East
+R0725,5113,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-04-11,App,Kolkata,East
+R0726,3231,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-01-29,Offline Retail,Delhi,North
+R0727,5349,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-04-16,App,Gurugram,North
+R0728,4051,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-02-24,Website,Bengaluru,South
+R0729,9527,1,Vitamin C Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-09-16,App,Lucknow,North
+R0730,5134,7,Onion Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-03-30,Offline Retail,Kolkata,East
+R0731,5547,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,3,Leaves a white cast on my skin tone.,2026-04-29,Website,Chennai,South
+R0732,9191,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-09-15,App,Delhi,North
+R0733,6650,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-05-28,Marketplace,Delhi,North
+R0734,9447,3,Ubtan Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-09-17,Marketplace,Mumbai,West
+R0735,9378,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Feels sticky and heavy in Chennai humidity, I start sweating within an hour.",2026-09-05,Marketplace,Bengaluru,South
+R0736,7522,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-07-06,Marketplace,Bengaluru,South
+R0737,9730,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-09-27,Website,Pune,West
+R0738,7112,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-06-21,App,Chennai,South
+R0739,3621,9,10% Niacinamide Serum 30ml,Serum,2,Pilling under sunscreen and makeup.,2026-02-12,Marketplace,Mumbai,West
+R0740,3852,1,Vitamin C Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-02-22,Website,Bengaluru,South
+R0741,1062,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2025-11-18,Marketplace,Mumbai,West
+R0742,4020,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2026-02-23,Offline Retail,Gurugram,North
+R0743,7982,7,Onion Shampoo 250ml,Shampoo,2,"Bottle arrived leaking, half the product spilled in the box.",2026-07-18,Website,Jaipur,North
+R0744,3078,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-01-27,Marketplace,Hyderabad,South
+R0745,2814,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2026-01-05,Website,Jaipur,North
+R0746,1313,6,Onion Hair Oil 150ml,Hair Oil,3,Strong onion smell stays in the hair.,2025-11-24,App,Delhi,North
+R0747,9538,12,Baby Lotion 200ml,Baby Care,2,The pump broke on the second day.,2026-09-14,Website,Kochi,South
+R0748,2212,3,Ubtan Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2025-12-16,Quick Commerce,Jaipur,North
+R0749,165,15,Charcoal Face Wash for Men 100ml,Men's Grooming,2,Order was delayed twice without any update.,2025-10-17,Marketplace,Kolkata,East
+R0750,4346,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-03-13,Marketplace,Bhubaneswar,East
+R0751,2790,8,Rice Water Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-01-18,Marketplace,Jaipur,North
+R0752,3197,12,Baby Lotion 200ml,Baby Care,5,Mild smell and no tears during bath time.,2026-01-31,Marketplace,Delhi,North
+R0753,3556,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2026-02-18,Website,Pune,West
+R0754,8720,9,10% Niacinamide Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-08-27,App,Bengaluru,South
+R0755,1202,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2025-11-12,Website,Bengaluru,South
+R0756,5351,13,Baby Shampoo 200ml,Baby Care,1,"Lotion is a bit runny, spills easily.",2026-04-15,Offline Retail,Mumbai,West
+R0757,2614,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-01-12,Marketplace,Chennai,South
+R0758,9615,10,Vitamin C Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-09-24,Marketplace,Chennai,South
+R0759,7817,12,Baby Lotion 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-07-24,Marketplace,Jaipur,North
+R0760,7893,3,Ubtan Face Wash 100ml,Face Wash,5,Leaves my face fresh and clean without feeling stretchy.,2026-07-19,App,Mumbai,West
+R0761,5164,6,Onion Hair Oil 150ml,Hair Oil,2,"Too sticky, needs two washes to remove.",2026-04-05,Quick Commerce,Delhi,North
+R0762,9163,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-09-04,App,Patna,East
+R0763,9236,6,Onion Hair Oil 150ml,Hair Oil,4,Non-sticky and washes off easily.,2026-09-02,Marketplace,Chennai,South
+R0764,1230,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2025-11-20,Marketplace,Delhi,North
+R0765,6730,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-06-12,Marketplace,Bengaluru,South
+R0766,3730,9,10% Niacinamide Serum 30ml,Serum,1,Caused tingling and redness on first use.,2026-02-08,App,Pune,West
+R0767,962,2,Tea Tree Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2025-11-03,Offline Retail,Chennai,South
+R0768,114,1,Vitamin C Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2025-10-23,Website,Chennai,South
+R0769,2587,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-01-04,Marketplace,Bengaluru,South
+R0770,8185,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-08-05,Website,Gurugram,North
+R0771,3893,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-02-26,Marketplace,Gurugram,North
+R0772,10158,3,Ubtan Face Wash 100ml,Face Wash,3,Order was delayed twice without any update.,2026-10-03,Website,Noida,North
+R0773,10205,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine. Delivered in 12 minutes, super convenient.",2026-10-03,Quick Commerce,Jaipur,North
+R0774,5920,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"In Kochi weather this turns oily and sticky, not matte at all.",2026-05-17,Marketplace,Bengaluru,South
+R0775,6595,8,Rice Water Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-06-06,App,Kolkata,East
+R0776,8977,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Too expensive for such a small tube, finishes in three weeks.",2026-08-26,Website,Pune,West
+R0777,6338,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"No white cast at all, blends in within seconds.",2026-05-20,Marketplace,Jaipur,North
+R0778,4780,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-03-17,App,Kochi,South
+R0779,1446,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2025-11-28,Website,Bengaluru,South
+R0780,2367,11,Oil-Free Moisturiser 80ml,Moisturiser,1,Cap was loose and the product leaked during delivery.,2025-12-30,Quick Commerce,Hyderabad,South
+R0781,1275,2,Tea Tree Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2025-11-08,Offline Retail,Mumbai,West
+R0782,825,1,Vitamin C Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2025-11-08,Marketplace,Ahmedabad,West
+R0783,1699,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2025-12-03,Website,Delhi,North
+R0784,7650,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-07-06,App,Pune,West
+R0785,1863,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2025-12-05,Offline Retail,Noida,North
+R0786,9136,2,Tea Tree Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-09-10,Website,Chennai,South
+R0787,8874,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2026-08-29,Website,Kochi,South
+R0788,6902,2,Tea Tree Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-06-07,App,Mumbai,West
+R0789,4531,12,Baby Lotion 200ml,Baby Care,4,"Safe ingredients, pediatrician approved it too.",2026-03-22,Website,Mumbai,West
+R0790,4389,1,Vitamin C Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-03-10,Website,Lucknow,North
+R0791,8423,10,Vitamin C Serum 30ml,Serum,3,Pilling under sunscreen and makeup.,2026-08-15,Quick Commerce,Bengaluru,South
+R0792,4210,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-03-14,Offline Retail,Hyderabad,South
+R0793,9987,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-09-29,Offline Retail,Patna,East
+R0794,1287,10,Vitamin C Serum 30ml,Serum,1,Caused tingling and redness on first use.,2025-11-20,Offline Retail,Patna,East
+R0795,9105,2,Tea Tree Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-09-05,Marketplace,Hyderabad,South
+R0796,5116,14,Beard Growth Oil 30ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-04-12,Website,Noida,North
+R0797,5072,9,10% Niacinamide Serum 30ml,Serum,3,Pilling under sunscreen and makeup.,2026-03-29,Offline Retail,Lucknow,North
+R0798,5681,9,10% Niacinamide Serum 30ml,Serum,2,Caused tingling and redness on first use.,2026-05-05,Offline Retail,Delhi,North
+R0799,7719,1,Vitamin C Face Wash 100ml,Face Wash,3,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-07-07,Website,Kolkata,East
+R0800,9917,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-10-01,Website,Delhi,North
+R0801,10154,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-10-11,Offline Retail,Kochi,South
+R0802,10197,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-10-20,Marketplace,Mumbai,West
+R0803,9369,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,Beard looks fuller and softer after regular use.,2026-09-04,Marketplace,Bengaluru,South
+R0804,9382,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-09-07,Marketplace,Bengaluru,South
+R0805,9591,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,3,"Too expensive for such a small tube, finishes in three weeks.",2026-09-26,Quick Commerce,Noida,North
+R0806,5118,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"Good protection, I didn't tan on my Goa trip.",2026-04-09,Quick Commerce,Delhi,North
+R0807,8010,15,Charcoal Face Wash for Men 100ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-07-16,Marketplace,Delhi,North
+R0808,5906,7,Onion Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-05-03,Marketplace,Delhi,North
+R0809,4731,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-03-20,Marketplace,Bengaluru,South
+R0810,4422,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,5,"Finally a sunscreen that doesn't make me look greasy in office. Delivered in 12 minutes, super convenient.",2026-03-10,Quick Commerce,Gurugram,North
+R0811,2727,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-01-06,Website,Chennai,South
+R0812,2177,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2025-12-28,App,Delhi,North
+R0813,8941,6,Onion Hair Oil 150ml,Hair Oil,3,Strong onion smell stays in the hair.,2026-08-25,Website,Delhi,North
+R0814,7547,15,Charcoal Face Wash for Men 100ml,Men's Grooming,2,Oil is greasy and the dropper leaks.,2026-07-06,Quick Commerce,Delhi,North
+R0815,426,13,Baby Shampoo 200ml,Baby Care,2,"Lotion is a bit runny, spills easily.",2025-10-30,App,Delhi,North
+R0816,4494,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-03-22,Marketplace,Jaipur,North
+R0817,3448,3,Ubtan Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-02-06,Marketplace,Lucknow,North
+R0818,2730,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-01-13,Website,Ahmedabad,West
+R0819,5514,10,Vitamin C Serum 30ml,Serum,5,Helped control oil and my pores look smaller.,2026-04-30,Marketplace,Mumbai,West
+R0820,5863,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Lightweight and works well under makeup.,2026-05-03,Offline Retail,Gurugram,North
+R0821,9469,12,Baby Lotion 200ml,Baby Care,4,"Very gentle on my baby's skin, no rashes.",2026-09-12,Quick Commerce,Bhubaneswar,East
+R0822,3018,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-01-24,App,Patna,East
+R0823,7024,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2026-06-18,Offline Retail,Gurugram,North
+R0824,8967,6,Onion Hair Oil 150ml,Hair Oil,4,Hair fall has reduced noticeably after a month.,2026-08-20,Marketplace,Kochi,South
+R0825,4563,13,Baby Shampoo 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-03-17,Website,Gurugram,North
+R0826,9431,3,Ubtan Face Wash 100ml,Face Wash,5,"Gentle enough for daily use, no breakouts so far.",2026-09-07,Offline Retail,Jaipur,North
+R0827,35,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2025-10-07,Marketplace,Hyderabad,South
+R0828,5793,8,Rice Water Shampoo 250ml,Shampoo,4,My hair feels soft and less frizzy.,2026-05-12,App,Mumbai,West
+R0829,4984,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-04-09,Website,Mumbai,West
+R0830,4303,13,Baby Shampoo 200ml,Baby Care,5,Mild smell and no tears during bath time.,2026-03-17,Website,Hyderabad,South
+R0831,6304,14,Beard Growth Oil 30ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-05-20,Website,Mumbai,West
+R0832,1518,13,Baby Shampoo 200ml,Baby Care,4,Mild smell and no tears during bath time.,2025-12-01,Quick Commerce,Jaipur,North
+R0833,5839,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,Beard looks fuller and softer after regular use.,2026-05-06,App,Kolkata,East
+R0834,989,7,Onion Shampoo 250ml,Shampoo,1,"Too much fragrance, gives me a headache.",2025-11-16,Marketplace,Bhubaneswar,East
+R0835,2130,6,Onion Hair Oil 150ml,Hair Oil,2,"Packaging looked tampered, seal was broken.",2025-12-14,Website,Mumbai,West
+R0836,2005,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-12-20,Marketplace,Pune,West
+R0837,3576,1,Vitamin C Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-02-16,Website,Mumbai,West
+R0838,2924,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2026-01-15,Offline Retail,Hyderabad,South
+R0839,2636,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2025-12-29,Website,Kochi,South
+R0840,9509,7,Onion Shampoo 250ml,Shampoo,3,Hair fall actually increased after switching to this.,2026-09-11,Marketplace,Mumbai,West
+R0841,3222,14,Beard Growth Oil 30ml,Men's Grooming,1,Cap was loose and the product leaked during delivery.,2026-01-31,App,Delhi,North
+R0842,6348,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,1,"Too expensive for such a small tube, finishes in three weeks.",2026-05-31,Offline Retail,Delhi,North
+R0843,1441,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2025-11-28,Marketplace,Kolkata,East
+R0844,3140,2,Tea Tree Face Wash 100ml,Face Wash,5,My dull skin looks brighter after three weeks of use.,2026-01-30,App,Ahmedabad,West
+R0845,6270,1,Vitamin C Face Wash 100ml,Face Wash,4,My dull skin looks brighter after three weeks of use.,2026-05-16,Offline Retail,Pune,West
+R0846,1523,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2025-12-03,Marketplace,Chennai,South
+R0847,8681,14,Beard Growth Oil 30ml,Men's Grooming,3,No beard growth even after six weeks.,2026-08-20,Quick Commerce,Pune,West
+R0848,3116,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-01-29,Quick Commerce,Kolkata,East
+R0849,9410,15,Charcoal Face Wash for Men 100ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-09-16,App,Gurugram,North
+R0850,3562,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-02-11,Marketplace,Hyderabad,South
+R0851,4248,6,Onion Hair Oil 150ml,Hair Oil,5,Hair fall has reduced noticeably after a month.,2026-03-05,Website,Bhubaneswar,East
+R0852,6276,12,Baby Lotion 200ml,Baby Care,3,The pump broke on the second day.,2026-05-24,Website,Hyderabad,South
+R0853,8810,12,Baby Lotion 200ml,Baby Care,1,Smell is stronger than other baby products.,2026-08-19,App,Kochi,South
+R0854,9528,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-09-14,Marketplace,Ahmedabad,West
+R0855,4757,9,10% Niacinamide Serum 30ml,Serum,2,"No visible results even after a month, overhyped.",2026-03-31,Marketplace,Delhi,North
+R0856,3268,6,Onion Hair Oil 150ml,Hair Oil,5,Non-sticky and washes off easily.,2026-01-22,Marketplace,Ahmedabad,West
+R0857,5243,12,Baby Lotion 200ml,Baby Care,5,"Safe ingredients, pediatrician approved it too.",2026-04-20,Quick Commerce,Noida,North
+R0858,9485,7,Onion Shampoo 250ml,Shampoo,4,Lathers well and a small amount is enough.,2026-09-24,App,Gurugram,North
+R0859,8270,14,Beard Growth Oil 30ml,Men's Grooming,4,"Good cleanser for oily skin, removes dirt well.",2026-08-01,Marketplace,Mumbai,West
+R0860,1809,8,Rice Water Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2025-11-29,Marketplace,Gurugram,North
+R0861,1762,1,Vitamin C Face Wash 100ml,Face Wash,2,The fragrance is too strong for sensitive skin.,2025-11-26,Marketplace,Delhi,North
+R0862,7601,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-07-08,App,Kolkata,East
+R0863,2107,6,Onion Hair Oil 150ml,Hair Oil,3,"Too sticky, needs two washes to remove.",2025-12-14,Marketplace,Bengaluru,South
+R0864,8762,12,Baby Lotion 200ml,Baby Care,5,"Very gentle on my baby's skin, no rashes.",2026-08-13,Offline Retail,Hyderabad,South
+R0865,1340,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Perfect for oily skin, keeps it hydrated without shine.",2025-11-20,Website,Lucknow,North
+R0866,5322,7,Onion Shampoo 250ml,Shampoo,5,Hair fall reduced after regular use with the oil.,2026-04-17,Website,Bhubaneswar,East
+R0867,9779,10,Vitamin C Serum 30ml,Serum,5,Dark spots visibly lighter after six weeks.,2026-09-27,App,Hyderabad,South
+R0868,3906,9,10% Niacinamide Serum 30ml,Serum,4,Dark spots visibly lighter after six weeks.,2026-02-20,Website,Jaipur,North
+R0869,10008,2,Tea Tree Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-10-01,Marketplace,Delhi,North
+R0870,8363,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Perfect for oily skin, keeps it hydrated without shine.",2026-08-08,Marketplace,Delhi,North
+R0871,738,13,Baby Shampoo 200ml,Baby Care,5,Mild smell and no tears during bath time.,2025-11-11,Quick Commerce,Bengaluru,South
+R0872,5558,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,4,Finally a sunscreen that doesn't make me look greasy in office.,2026-04-25,Marketplace,Noida,North
+R0873,3140,2,Tea Tree Face Wash 100ml,Face Wash,4,Lovely fragrance and a little goes a long way.,2026-01-31,App,Ahmedabad,West
+R0874,3798,11,Oil-Free Moisturiser 80ml,Moisturiser,2,Breaks me out around the nose.,2026-02-20,Marketplace,Hyderabad,South
+R0875,9572,11,Oil-Free Moisturiser 80ml,Moisturiser,3,"Too light for winter, my skin still feels dry.",2026-09-17,Website,Chennai,South
+R0876,214,3,Ubtan Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2025-10-24,Website,Delhi,North
+R0877,5648,1,Vitamin C Face Wash 100ml,Face Wash,2,"Makes my skin very dry after washing, had to use moisturiser immediately.",2026-04-26,Marketplace,Bengaluru,South
+R0878,7191,8,Rice Water Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-06-29,Marketplace,Mumbai,West
+R0879,3556,7,Onion Shampoo 250ml,Shampoo,4,Hair fall reduced after regular use with the oil.,2026-02-16,Website,Pune,West
+R0880,6878,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-06-13,Marketplace,Kolkata,East
+R0881,2723,9,10% Niacinamide Serum 30ml,Serum,5,"Absorbs quickly, not sticky at all.",2026-01-02,Marketplace,Mumbai,West
+R0882,7470,2,Tea Tree Face Wash 100ml,Face Wash,2,Caused small breakouts on my chin.,2026-07-01,Marketplace,Kolkata,East
+R0883,5760,11,Oil-Free Moisturiser 80ml,Moisturiser,5,"Light gel texture, great for summer.",2026-05-11,Offline Retail,Delhi,North
+R0884,5769,6,Onion Hair Oil 150ml,Hair Oil,4,Non-sticky and washes off easily.,2026-05-03,Website,Pune,West
+R0885,5607,9,10% Niacinamide Serum 30ml,Serum,4,"Absorbs quickly, not sticky at all.",2026-04-24,Website,Pune,West
+R0886,2221,6,Onion Hair Oil 150ml,Hair Oil,4,"The smell is mild, not as strong as I expected from onion.",2025-12-28,Marketplace,Bengaluru,South
+R0887,4129,7,Onion Shampoo 250ml,Shampoo,5,My hair feels soft and less frizzy.,2026-03-07,Quick Commerce,Lucknow,North
+R0888,8979,10,Vitamin C Serum 30ml,Serum,2,Pilling under sunscreen and makeup.,2026-09-01,Offline Retail,Ahmedabad,West
+R0889,1786,7,Onion Shampoo 250ml,Shampoo,1,Made my scalp itchy and dry.,2025-12-10,App,Ahmedabad,West
+R0890,4290,2,Tea Tree Face Wash 100ml,Face Wash,4,Leaves my face fresh and clean without feeling stretchy.,2026-03-16,Marketplace,Patna,East
+R0891,7739,11,Oil-Free Moisturiser 80ml,Moisturiser,4,"Light gel texture, great for summer.",2026-07-15,Offline Retail,Gurugram,North
+R0892,5944,6,Onion Hair Oil 150ml,Hair Oil,4,Hair fall has reduced noticeably after a month.,2026-05-04,Offline Retail,Mumbai,West
+R0893,5184,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,4,"Good protection, I didn't tan on my Goa trip.",2026-04-13,Marketplace,Delhi,North
+R0894,9334,6,Onion Hair Oil 150ml,Hair Oil,2,Didn't see any change in hair fall after two months.,2026-09-13,Offline Retail,Chennai,South
+R0895,5222,8,Rice Water Shampoo 250ml,Shampoo,5,Lathers well and a small amount is enough.,2026-04-18,App,Gurugram,North
+R0896,5555,4,Ultra Light Sunscreen SPF 50 50g,Sunscreen,2,"Sticky feel in humid weather, have to blot my face again and again.",2026-05-03,Website,Hyderabad,South
+R0897,9327,3,Ubtan Face Wash 100ml,Face Wash,4,"Gentle enough for daily use, no breakouts so far.",2026-09-09,Website,Mumbai,West
+R0898,8493,5,Matte Gel Sunscreen SPF 50 50g,Sunscreen,1,"Too greasy for the humid weather here, melts off by noon.",2026-08-10,Offline Retail,Hyderabad,South
+R0899,9677,14,Beard Growth Oil 30ml,Men's Grooming,5,"Good cleanser for oily skin, removes dirt well.",2026-09-30,Website,Ahmedabad,West
+R0900,10090,3,Ubtan Face Wash 100ml,Face Wash,5,Lovely fragrance and a little goes a long way.,2026-10-11,Marketplace,Mumbai,West
